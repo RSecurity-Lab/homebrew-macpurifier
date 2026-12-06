@@ -2,8 +2,8 @@
 # release-app.yml rewrites `version` and `sha256` at every release; never edit them by hand.
 # 1.0.0 and 1.1.0 were set by hand: published from local builds on 2026-11-21 (release runbook, part D).
 cask "macpurifier" do
-  version "1.1.0"
-  sha256 "1b9e96dbdc8458c4fd3389c4bd0ec275de966f30b567db743add122ca8ffebc0"
+  version "1.2.0"
+  sha256 "5669e968adcde24704d4421d925c111a7adb0d76a223497ca5a6b74fdc5fa6a1"
 
   url "https://github.com/RSecurity-Lab/macpurifier-releases/releases/download/v#{version}/MacPurifier-#{version}.zip"
   name "MacPurifier"
